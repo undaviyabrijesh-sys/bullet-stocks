@@ -1,23 +1,31 @@
 {
  "triggered": {
   "2026-12": [
+   "AETHER",
    "DYNAMATECH",
+   "GREAVESCOT",
+   "HAL",
+   "MACPOWER",
    "SPORTKING",
    "WOCKPHARMA"
   ]
  },
  "entry_alerted": [
   "ADANIPORTS",
+  "AETHER",
   "ANANDRATHI",
   "COFORGE",
   "CUPID",
   "DIVISLAB",
   "DYNAMATECH",
   "ETERNAL",
+  "GREAVESCOT",
+  "HAL",
   "KINGFA",
   "KOTAKBANK",
   "KRISHANA",
   "LAURUSLABS",
+  "MACPOWER",
   "MBAPL",
   "NAVINFLUOR",
   "NAZARA",
@@ -40,14 +48,18 @@
   "ADANIPORTS",
   "ALIVUS",
   "ANANDRATHI",
+  "AVADHSUGAR",
   "BEML",
   "BOSCHLTD",
   "CHENNPETRO",
   "COFORGE",
+  "CRAFTSMAN",
   "DIVISLAB",
   "ETERNAL",
+  "GLENMARK",
   "GREAVESCOT",
   "HAL",
+  "ICIL",
   "KARURVYSYA",
   "KOTAKBANK",
   "KRISHNADEF",
@@ -84,7 +96,7 @@
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
    "migration_note": "Migrated from legacy single-target state; staged targets start from original entry.",
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "KINGFA": {
    "entry": 6733.02,
@@ -106,7 +118,7 @@
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
    "migration_note": "Migrated from legacy single-target state; staged targets start from original entry.",
-   "last_processed_bar": "2026-12-01T11:13:00+05:30"
+   "last_processed_bar": "2026-12-02T12:48:00+05:30"
   },
   "SONACOMS": {
    "entry": 853.74,
@@ -128,7 +140,7 @@
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
    "migration_note": "Migrated from legacy single-target state; staged targets start from original entry.",
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "KRISHANA": {
    "entry": 234.6,
@@ -150,7 +162,7 @@
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
    "migration_note": "Migrated from legacy single-target state; staged targets start from original entry.",
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:52:00+05:30"
   },
   "NITINSPIN": {
    "entry": 690.25,
@@ -172,7 +184,7 @@
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
    "migration_note": "Migrated from legacy single-target state; staged targets start from original entry.",
-   "last_processed_bar": "2026-12-01T11:15:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "PHOENIXLTD": {
    "entry": 2044.0,
@@ -193,7 +205,7 @@
    "trailing": false,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "ADANIPORTS": {
    "entry": 1915.0,
@@ -214,7 +226,7 @@
    "trailing": false,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "DIVISLAB": {
    "entry": 10074.5,
@@ -237,7 +249,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "ANANDRATHI": {
    "entry": 2347.0,
@@ -260,7 +272,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "ETERNAL": {
    "entry": 354.20001220703125,
@@ -283,7 +295,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "SHYAMMETL": {
    "entry": 1274.5999755859375,
@@ -306,7 +318,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "KOTAKBANK": {
    "entry": 473.75,
@@ -329,7 +341,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "SBC": {
    "entry": 68.72000122070312,
@@ -352,7 +364,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "NAVINFLUOR": {
    "entry": 9000.0,
@@ -375,7 +387,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "TFCILTD": {
    "entry": 169.61000061035156,
@@ -398,7 +410,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "SOUTHBANK": {
    "entry": 58.54999923706055,
@@ -421,7 +433,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "LAURUSLABS": {
    "entry": 2458.699951171875,
@@ -444,7 +456,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "CUPID": {
    "entry": 379.5,
@@ -467,7 +479,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "SSWL": {
    "entry": 571.7000122070312,
@@ -490,7 +502,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "NAZARA": {
    "entry": 428.6499938964844,
@@ -513,7 +525,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "SPECTRUM": {
    "entry": 4444.0,
@@ -536,7 +548,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "COFORGE": {
    "entry": 2120.5,
@@ -559,7 +571,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:16:00+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "SPORTKING": {
    "entry": 259.5,
@@ -582,7 +594,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:18:21+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "DYNAMATECH": {
    "entry": 14547.0,
@@ -605,7 +617,7 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:18:21+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
   },
   "WOCKPHARMA": {
    "entry": 2411.0,
@@ -628,7 +640,99 @@
    "trail_activation_date": null,
    "remaining_fraction": 1.0,
    "realised_pnl_fraction": 0.0,
-   "last_processed_bar": "2026-12-01T11:18:21+05:30"
+   "last_processed_bar": "2026-12-02T12:53:00+05:30"
+  },
+  "GREAVESCOT": {
+   "entry": 347.20001220703125,
+   "initial_sl": 260.40000915527344,
+   "sl": 260.40000915527344,
+   "level": 338.3500061035156,
+   "opened": "2026-12-02T12:55:13+05:30",
+   "setup_month": "Nov'26",
+   "monthly_sma20": 203.21850051879883,
+   "monthly_sma10": 204.0269989013672,
+   "t1": 434.00001525878906,
+   "t2": 486.0800170898437,
+   "t3": 520.8000183105469,
+   "t4": 694.4000244140625,
+   "strategy_version": 3,
+   "t1_done": false,
+   "t2_done": false,
+   "t3_done": false,
+   "trailing": false,
+   "trail_activation_date": null,
+   "remaining_fraction": 1.0,
+   "realised_pnl_fraction": 0.0,
+   "last_processed_bar": "2026-12-02T12:55:13+05:30"
+  },
+  "HAL": {
+   "entry": 5475.5,
+   "initial_sl": 4542.164990234375,
+   "sl": 4542.164990234375,
+   "level": 5306.0,
+   "opened": "2026-12-02T12:55:13+05:30",
+   "setup_month": "Nov'26",
+   "monthly_sma20": 4542.164990234375,
+   "monthly_sma10": 4466.82001953125,
+   "t1": 6844.375,
+   "t2": 7665.7,
+   "t3": 8213.25,
+   "t4": 10951.0,
+   "strategy_version": 3,
+   "t1_done": false,
+   "t2_done": false,
+   "t3_done": false,
+   "trailing": false,
+   "trail_activation_date": null,
+   "remaining_fraction": 1.0,
+   "realised_pnl_fraction": 0.0,
+   "last_processed_bar": "2026-12-02T12:55:13+05:30"
+  },
+  "MACPOWER": {
+   "entry": 2499.800048828125,
+   "initial_sl": 1874.8500366210938,
+   "sl": 1874.8500366210938,
+   "level": 2450.0,
+   "opened": "2026-12-02T12:55:13+05:30",
+   "setup_month": "Nov'26",
+   "monthly_sma20": 1204.542495727539,
+   "monthly_sma10": 1497.2649963378906,
+   "t1": 3124.7500610351562,
+   "t2": 3499.7200683593746,
+   "t3": 3749.7000732421875,
+   "t4": 4999.60009765625,
+   "strategy_version": 3,
+   "t1_done": false,
+   "t2_done": false,
+   "t3_done": false,
+   "trailing": false,
+   "trail_activation_date": null,
+   "remaining_fraction": 1.0,
+   "realised_pnl_fraction": 0.0,
+   "last_processed_bar": "2026-12-02T12:55:13+05:30"
+  },
+  "AETHER": {
+   "entry": 1913.300048828125,
+   "initial_sl": 1434.9750366210938,
+   "sl": 1434.9750366210938,
+   "level": 1805.0,
+   "opened": "2026-12-02T12:55:13+05:30",
+   "setup_month": "Nov'26",
+   "monthly_sma20": 1103.882501220703,
+   "monthly_sma10": 1401.7400024414062,
+   "t1": 2391.6250610351562,
+   "t2": 2678.6200683593747,
+   "t3": 2869.9500732421875,
+   "t4": 3826.60009765625,
+   "strategy_version": 3,
+   "t1_done": false,
+   "t2_done": false,
+   "t3_done": false,
+   "trailing": false,
+   "trail_activation_date": null,
+   "remaining_fraction": 1.0,
+   "realised_pnl_fraction": 0.0,
+   "last_processed_bar": "2026-12-02T12:55:13+05:30"
   }
  },
  "closed": [
