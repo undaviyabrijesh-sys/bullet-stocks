@@ -74,20 +74,6 @@
    "symbol": "ASAHIINDIA"
   },
   {
-   "level": 1859.9000244140625,
-   "trigger": 1897.0980249023437,
-   "monthly_sma20": 1347.3800048828125,
-   "monthly_sma10": 1542.8,
-   "monthly_sma20_undercut": true,
-   "monthly_sma20_undercut_month": "Feb'26",
-   "static_score": 47.698851961221365,
-   "vol_ratio": 1.2660501115569598,
-   "rs": 0.19837222320055758,
-   "base_range": 0.2198541574722408,
-   "setup_month": "Nov'26",
-   "symbol": "AUROPHARMA"
-  },
-  {
    "level": 1458.9000244140625,
    "trigger": 1488.0780249023437,
    "monthly_sma20": 1239.1599975585937,
